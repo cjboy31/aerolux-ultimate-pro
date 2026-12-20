@@ -1,13 +1,22 @@
-# Getting started
+# Install or update Aviators Edition
 
-Close X-Plane before installing or updating Aviators Edition on Windows.
+For X-Plane 12.3 or newer on Windows. Close X-Plane before making changes.
 
-If you already have Aerolux Manager, open it and select **Install** or **Update** next to your X-Plane 12 copy. Manager keeps your saved settings.
+1. Download [Aerolux-Ultimate-Pro-Aviators-Edition-2.1.5-Windows.zip](https://github.com/cjboy31/aerolux-ultimate-pro/releases/download/aerolux-2.1.5/Aerolux-Ultimate-Pro-Aviators-Edition-2.1.5-Windows.zip). Extract the whole ZIP to a temporary folder outside X-Plane.
+2. Open `XPFSR24/AeroluxManager.exe` in the extracted folder. Keep the files around it together.
+3. Select the correct X-Plane installation. Choose **Install** or **Update** and let Manager finish before starting X-Plane.
+4. Open the **Plugins** menu in X-Plane. Look under **Aerolux** for AirmassWx, TurbulenceFX, InertiaFX and WorldFX. VisionFX runs from the separate `XPFSR24` folder.
 
-For a manual install, download `Aerolux-Ultimate-Pro-Aviators-Edition-2.0.0-Windows.zip` from the [latest release](../../releases/latest). Extract its four folders (`XPFSR24`, `AeroluxAirmass`, `AeroluxTurbulenceFX`, and `AeroluxHeadMotion`) into `X-Plane 12/Resources/plugins`. The release page also explains the VisionFX-only ZIP for older versions of Manager.
+## Upgrading from 2.0.0
+
+Use the new Manager in the full download. It carries over saved settings and moves the old standalone plugin folders to a backup. Leave those folders in place until the upgrade finishes. If an older Manager has trouble with the new folder layout, close it and follow the steps above.
+
+## First-time manual install
+
+For a clean installation, copy both `XPFSR24` and `Aerolux` directly into `X-Plane 12/Resources/plugins`. Check that each folder contains `64/win.xpl`. Follow any restart prompts.
+
+The smaller `Aerolux-2.1.5-Windows.zip` on the [release page](https://github.com/cjboy31/aerolux-ultimate-pro/releases/tag/aerolux-2.1.5) contains only VisionFX for older updaters. Choose the full Aviators Edition ZIP for all five features.
 
 ## Get help
 
-If you need help, [ask in Discussions](../../discussions). If something goes wrong, use [Report a problem](../../issues/new?template=report.yml). If the mod will not start, use the [Startup check form](../../issues/new?template=startup.yml).
-
-Reports are public. Open your report file and remove anything you do not want to share before attaching it.
+[Ask in Discussions](../../discussions), [report a problem](../../issues/new?template=report.yml) or [request startup help](../../issues/new?template=startup.yml). Reports are public. Remove personal information from attachments first.

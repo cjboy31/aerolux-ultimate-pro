@@ -1,18 +1,17 @@
-# Aerolux Ultimate Pro: Aviators Edition
+# Aerolux Ultimate Pro — Aviators Edition
 
-Aerolux Ultimate Pro: Aviators Edition for X-Plane 12 on Windows.
+[Download Aviators Edition 2.1.5 for Windows](https://github.com/cjboy31/aerolux-ultimate-pro/releases/download/aerolux-2.1.5/Aerolux-Ultimate-Pro-Aviators-Edition-2.1.5-Windows.zip) · [Install or update](GUIDE.md) · [Release notes](https://github.com/cjboy31/aerolux-ultimate-pro/releases/tag/aerolux-2.1.5)
 
-- [Download Aviators Edition 2.0.0 for Windows](../../releases/latest)
-- [Ask a question or share ideas](../../discussions)
-- [Report a problem](../../issues/new?template=report.yml)
+For X-Plane 12.3 or newer on Windows. Close X-Plane before installing. If you are upgrading from 2.0.0, use the Manager included in the full download to move your settings to the new layout.
 
-Aviators Edition is one package with four plugins:
+| Feature | What it does |
+| --- | --- |
+| VisionFX Pro | Select AMD FSR or NVIDIA DLSS, adjust anti-aliasing and frame generation, and control lighting on X-Plane clouds. Available options depend on your graphics card. |
+| AirmassWx Pro | Bring real-world winds, temperatures, clouds and visibility into your flight. Open the weather app from the Plugins menu. |
+| TurbulenceFX Pro | Apply turbulence from your selected weather source to the aircraft. |
+| InertiaFX Pro | Adjust how your view responds to acceleration, turns, turbulence and touchdown. |
+| WorldFX Pro | Adjust road traffic and the appearance of the Sun and Moon. |
 
-- **VisionFX Pro**: AMD FSR upscaling, frame generation and anti-aliasing, with better light on clouds and aircraft. NVIDIA DLSS on GeForce RTX cards.
-- **AirmassWx Pro**: real-world wind, temperature, clouds and visibility, with its own app.
-- **TurbulenceFX Pro**: bumps from real turbulence forecasts and the air around you.
-- **InertiaFX Pro**: your head and body move with speeding up, braking, turns and bumps.
+[Ask a question](../../discussions) · [Report a problem](../../issues/new?template=report.yml)
 
-To install or update, close X-Plane and open Aerolux Manager. For a manual install, see the [install guide](GUIDE.md).
-
-Issue reports and discussions in this repository are public. Check files for personal information before sharing them.
+Reports and discussions are public. Check attachments for personal information before posting.
